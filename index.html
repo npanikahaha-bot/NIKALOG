@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery </title>
+    <style>
+      body,h1,h2,nav,ul,li,a,img {
+        margin: 0;
+        padding: 0;
+        border: 0;
+        font-size: 100%;
+        font: inherit;
+        vertical-align: baseline;
+        list-style: none;
+        text-decoration: none;
+      }
+
+      body{
+        font-family:'Segoe Ul', Tahoma,Geneva,verdana,sans-serif;
+        line-height: 1.6;
+        background-color: #fff;
+        color: #333;
+             }
+
+      header{
+        background-color:#000000;
+        border-bottom: 4px solid#ff69b4;
+        padding: 1rem 0;
+        position: sticky;
+        top: 0;
+        z-index:1000;
+      }
+
+      nav{
+        display: flex;
+        justify-content:space-between;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      .logo{
+        font-size: 1.5rem;
+        font-weight: 700;
+        color:#ffffff;
+
+      }
+
+      .nav-links{
+        display: Flex;
+        gap: 2rem;
+      }
+      
+      .nav-links a {
+        color:#ffffff;
+        font-weight: 500;
+        transition: all 0.3s ease;
+        padding: 0.5rem 1rem;
+        border-radius: 4px;
+      }
+
+      .nav-links a:hover{
+        color: #ff69b4;;
+        background-color: rgba(255,105,180,0.1);
+        
+      }
+
+        .container{
+          width:90%;
+          max-width: 1200px;
+          margin: 0 auto;
+          padding: 2rem 0;
+        }
+
+      .gallery {
+        display: grid;
+        grid-template-columns:repeat(3,1fr);
+        gap: 20px;
+        margin-top: 2rem
+      
+      }
+
+      .gallery a{
+        display: block;
+        transition:transform 0.3s ease;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow:5px 5px 10px rgba(0, 0, 0, 0.8)
+      }
+
+      .gallery img{
+        width: 100%;
+        height:auto;
+        display: block;
+        
+      }
+      
+      #image-gallery h1{
+        font-weight:bold;
+      }
+
+    </style>
+    </head>
+    <body>
+      <header>
+        <nav>
+
+        <div class="logo">My Site</div>
+            <ul class="nav-links">
+              <li><a href="#">Home</a></li>
+                
+                <li><a href="#Image-gallery"></a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+          </nav>
+          </header>
+
+        <section id="image-gallery">
+          <div class="container">
+            <h1>Image Gallery</h1>
+            <div class="gallery">
+              <a href="Mypic"><img src="Mypic - Copy - Copy - Copy.jpg" alt="Image 1"></a>
+              <a href="Mypic"><img src="Mypic - Copy - Copy.jpg" alt="Image 2"></a>   
+              <a href="Mypic"><img src="Mypic - Copy.jpg" alt="Image 3"></a>
+              <a href="Mypic"><img src="Mypic - Copy.webp" alt="Image 4"></a>
+              <a href="Mypic"><img src="Mypic.jpg" alt="Image 5"></a>
+              <a href="Mypic"><img src="Mypic1 - Copy (2).jpg                                                         " alt="Image 6"></a>
+
+            </div>
+        </div>
+        </section>  
+</body>
+</html>
+    
+</body>
+</html>
